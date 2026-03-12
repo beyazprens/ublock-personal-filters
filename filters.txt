@@ -1,0 +1,262 @@
+! 10 Tem 2025 https://www.enucuzgb.com
+www.enucuzgb.com##body > .card > .card-body
+www.enucuzgb.com###lj474oq511io1752145921594
+
+
+
+! 16 Eki 2025 https://steambackgrounds.com
+steambackgrounds.com###takeover
+
+||hdfilmcehennemi.date^*type=sortedAds$important
+||www.hdfilmcehennemi.date/r/$important
+||stplay.cfd/ads/*$important
+
+||www.7lxwwo2.top/ads/*$important
+||Prizezo.com/ads/*$important
+
+! 26 Eki 2025 https://www.chess.com
+www.chess.com##.bot-speech-content-botMessage
+
+! 28 Eki 2025 https://spotdownloader.com
+||spotdownloader.com/ad-test.html$subdocument
+
+reddit.com##[noun="games_drawer"], [noun="games_drawer"]+hr
+
+! 2 Kas 2025 https://www.deviantart.com
+www.deviantart.com##.lHr4CD.Z0JgOG.OzEn9n.fOhegO.reset-link
+||www.deviantart.com/_nsfgfb/$subdocument
+
+! 3 Kas 2025 https://github.com
+github.com##.text-left.js-social-updatable.js-user-list-menu-content-root > .flex-column.d-flex
+
+! 5 Kas 2025 https://yavasgir7.com
+yavasgir7.com###ads-inside-main
+
+! 5 Kas 2025 https://turkifsaking.com
+turkifsaking.com##[href^="https://media.madaffiliates.com/redirect.aspx"]
+
+! 7 Kas 2025 https://builtbybit.com
+builtbybit.com##.js-resourceListItem-55297.js-inlineModContainer.structItem--resource.structItem
+builtbybit.com##.notice-content
+
+! 14 Kas 2025 https://serverjar.org
+serverjar.org##[src]
+
+! 15 Kas 2025 https://disk.yandex.com.tr
+disk.yandex.com.tr##.action-buttons__antifo-tooltip.Tooltip_view_default.Tooltip_size_s.Tooltip_state_warning.Tooltip_visible.Tooltip.Popup2_view_default.Popup2_target_anchor.Popup2_visible.Popup2
+
+! 15 Kas 2025 https://dstat.st
+dstat.st##.navbar-header
+dstat.st###banner-container
+dstat.st##.swal2-backdrop-show.swal2-center.swal2-container
+
+! 15 Kas 2025 https://www.npmjs.com
+www.npmjs.com##.z-999.tr.pa0.ma0.list._1a444dba
+
+moovitapp.com##+js(set, ayManagerEnv, {})
+moovitapp.com##+js(set, googletag, { cmd: 1 })
+
+moovitapp.com##+js(set, ayManagerEnv, {})
+moovitapp.com##+js(set, googletag, { cmd: [] })
+
+moovitapp.com##+js(aopr, googletag)
+||moovitapp.com/assets//webapp..js$script
+
+! 24 Kas 2025 https://www.spigotmc.org
+||static.spigotmc.org/styles/spigot/style/footer_bg.png$image
+www.spigotmc.org##.Notices.PanelScroller
+
+! 28 Kas 2025 https://abfielder.com
+abfielder.com###adblock-modal
+abfielder.com##.text-center.bg-danger-subtle.shadow-sm.h-100.card
+
+! 8 Ara 2025 https://huggingface.co
+@@||huggingface.co/js/$script
+
+! 11 Ara 2025 https://colormytree.me
+colormytree.me##.css-1t8igtb.ad-blur
+
+! 14 Ara 2025 https://www.justwatch.com
+www.justwatch.com##.layout-container
+
+! 14 Ara 2025 https://msubtitles.lowlevel1989.click
+msubtitles.lowlevel1989.click##.show.fade.modal-backdrop
+
+! 16 Ara 2025 https://trackerslist.com
+trackerslist.com##.sidebar
+
+! 16 Ara 2025 https://metorrent.nodemixaholic.com
+metorrent.nodemixaholic.com##+js(noalert)
+
+yandex.com.tr##.Root[id^="advRsyaReact"]
+
+! 16 Ara 2025 https://yandex.com.tr
+yandex.com.tr##.SerpFooter
+
+! 16 Ara 2025 https://www.fullhdfilmizlesene.tv
+www.fullhdfilmizlesene.tv##.duyuru-alan.alan
+
+||cdn.jsdelivr.net/npm/disable-devtool^
+
+! 18 Ara 2025 https://www.geckoandfly.com
+www.geckoandfly.com###sidebar
+! Geckoandfly - İçeriği ortala ve sağa yaslamayı iptal et
+geckoandfly.com###primary-container:style(float: none !important; width: 100% !important; max-width: 1000px !important; margin: 0 auto !important;)
+
+! 18 Ara 2025 https://www.geckoandfly.com
+www.geckoandfly.com##.yarpp-related
+www.geckoandfly.com###comments
+www.geckoandfly.com###footer-widgets
+
+||hoyatag.com^
+||gripcollar.xyz^
+##a[href*="gripcollar.xyz"]
+||zedload.com^
+
+! 18 Ara 2025 https://argonuts.co
+argonuts.co##.flex[class^="gal-"]
+argonuts.co###noindex
+
+! 20 Ara 2025 https://www.youtube.com
+www.youtube.com##.ytgif-theme-dark.ytgif-large-player.ytgif-player-button.ytgif-button.ytp-button
+www.youtube.com##.branding-img-container.ytp-button
+
+
+www.youtube.com##ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope
+www.youtube.com###voice-search-button
+www.youtube.com##ytd-reel-shelf-renderer.ytd-item-section-renderer.style-scope
+www.youtube.com##.yt-content-metadata-view-model__badge
+www.youtube.com###ticket-shelf
+www.youtube.com##ytd-reel-shelf-renderer.ytd-structured-description-content-renderer.style-scope
+www.youtube.com###infocards-section
+www.youtube.com##.yt-core-attributed-string--inline-block-mod
+www.youtube.com###teaser-carousel
+
+! 22 Ara 2025 https://moovitapp.com
+moovitapp.com##mv-qr-code-banner.ng-star-inserted
+moovitapp.com##mv-community-banner
+
+wolfmax4k.com##div.col-lg-2:has(a[href*="ggpick.com"])
+
+! 22 Ara 2025 https://wolfmax4k.com
+wolfmax4k.com##.layout-ads
+
+! 23 Ara 2025 https://torrentz.eu.com
+torrentz.eu.com##.full-width-image
+
+! 27 Ara 2025 https://sinosoft.guru
+sinosoft.guru##.list-inline
+sinosoft.guru##.header
+sinosoft.guru##.whatsapp-chat.btn
+sinosoft.guru###subscribe
+sinosoft.guru##.clearfix.footer-top
+
+! 29 Ara 2025 https://run.ooni.org
+run.ooni.org##.border-blue-600.border.p-6.bg-white
+
+! 1 Oca 2026 https://www.youtube.com
+www.youtube.com##.ytp-fullscreen-quick-actions
+www.youtube.com##.ytp-ce-size-1920
+www.youtube.com##.ytp-ce-size-1280
+
+! 3 Oca 2026 https://soft.3dmgame.com
+soft.3dmgame.com###yxj_fmt_gg
+
+! 3 Oca 2026 https://sourceforge.net
+sourceforge.net##li.can-trunc.standard.nel
+
+! YT Homepage and Subscriptions - Hide the Shorts section
+youtube.com##[is-shorts]
+! YT Menu - Hide the Shorts button
+www.youtube.com###guide [title="Shorts"], .ytd-mini-guide-entry-renderer[title="Shorts"]
+! YT Search - Hide Shorts
+www.youtube.com##ytd-search ytd-video-renderer:has([overlay-style="SHORTS"])
+! YT Search, Channels and Sidebar or below the player - Hide the Shorts sections
+www.youtube.com##ytd-reel-shelf-renderer
+! YT Channels - Hide the Shorts tab
+www.youtube.com##[tab-title="Shorts"]
+! YT Subscriptions - Hide Shorts - Grid View
+www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-grid-video-renderer:has([overlay-style="SHORTS"])
+! YT Subscriptions - Hide Shorts - List View
+www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-video-renderer:has([overlay-style="SHORTS"])
+! YT Subscriptions - New Layout - Hide Shorts
+www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-item-renderer:has([overlay-style="SHORTS"])
+! YT Sidebar - Hide Shorts
+www.youtube.com###related ytd-compact-video-renderer:has([overlay-style="SHORTS"])
+
+! 5 Oca 2026 https://www.youtube.com
+www.youtube.com##yt-related-chip-cloud-renderer
+
+! 16 Oca 2026 https://www.google.com
+www.google.com###itamenu
+
+! Reklam engelleyici uyarısını gizle
+quickabdest.com##.MuiDialog-root
+quickabdest.com##.MuiBackdrop-root
+
+! Sayfa kaydırma kilidini (scroll) zorla aç
+quickabdest.com##body:style(overflow:auto !important;)
+
+
+www.youtube.com###primary.ytd-watch-flexy:style(max-width: 133vh !important)
+
+! 8 Şub 2026 https://www.youtube.com
+www.youtube.com##.ytLockupAttachmentsViewModelHost
+
+! 28 Şub 2026 https://www.linkedin.com
+www.linkedin.com##.stuck.show.sticky-header
+
+medium.com##div[role="dialog"][aria-modal="true"]
+medium.com##.pw-susi-modal
+medium.com##.agw
+
+medium.com##body > div:not([id]):has(.branch-journeys-top)
+
+
+! YouTube üyelere özel içerikleri gizle
+www.youtube.com##ytd-rich-item-renderer:has(.yt-badge-shape--membership)
+www.youtube.com##ytd-video-renderer:has(.yt-badge-shape--membership)
+www.youtube.com##ytd-compact-video-renderer:has(.yt-badge-shape--membership)
+
+www.youtube.com##ytd-rich-item-renderer:has(.badge-style-type-members-only)
+www.youtube.com##ytd-video-renderer:has(.badge-style-type-members-only)
+www.youtube.com##ytd-compact-video-renderer:has(.badge-style-type-members-only)
+www.youtube.com##[page-subtype="channels"] ytd-rich-item-renderer:has(.badge-style-type-members-only)
+
+
+! YouTube 2025 Player Arka Plan Temizleyici
+! Buton gruplarını saran ana "hap" arka planını kaldır
+www.youtube.com##.ytp-chrome-controls .ytp-right-controls:style(background: transparent !important; backdrop-filter: none !important; border-radius: 0 !important;)
+
+! Ses ve zaman çubuğu alanındaki arka planları kaldır
+www.youtube.com##.ytp-delhi-modern.ytp-delhi-horizontal-volume-controls .ytp-volume-area:style(background: transparent !important; backdrop-filter: none !important; border-radius: 0 !important;)
+www.youtube.com##.ytp-delhi-modern .ytp-time-wrapper:not(.ytp-miniplayer-ui *):style(background: transparent !important; backdrop-filter: none !important; border-radius: 0 !important;)
+
+! Butonların üzerine gelince oluşan hover etkisini ve arka planını sıfırla
+www.youtube.com##.ytp-chrome-controls .ytp-button:style(background: transparent !important; box-shadow: none !important; border-radius: 0 !important;)
+
+! 5 Mar 2026 https://www.youtube.com
+www.youtube.com##button[aria-label="Üyelere özel"]
+
+
+! PyLingual Modal Penceresini ve Arka Plan Karartmasını Gizle
+pylingual.io##.modal-backdrop
+pylingual.io##div[role="dialog"][aria-modal="true"]
+
+! Sayfayı aşağı kaydırma (scroll) engelini kaldır
+pylingual.io##body:style(overflow: auto !important; padding-right: 0px !important;)
+
+! 9 Mar 2026 https://greasyfork.org
+greasyfork.org##.ad-entry
+
+! 9 Mar 2026 https://memoryhackers.org
+memoryhackers.org##.notice-content
+memoryhackers.org##.js-notices.notices--isMulti.notices--block.notices
+memoryhackers.org##.MHthreadInfo2
+
+startpage.com##.privacy-extension-and-app-widget
+
+
+
+youtube.com##ytd-rich-item-renderer:has(ytd-ad-slot-renderer)
+
